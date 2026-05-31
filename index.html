@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>barbearia-do-ze</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">barbearia-do-ze</div>
+            <button class="mobile-menu" id="mobile-menu">☰</button>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#benefits">Benefícios</a></li>
+                <li><a href="#features">Recursos</a></li>
+                <li><a href="#cta" class="nav-cta">Quero Saber Mais</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="hero" class="hero">
+        <div class="hero-content">
+            <h1>Solução Completa Para o Seu Negócio</h1>
+            <p>Transforme sua presença digital com tecnologia de ponta e resultados reais.</p>
+            <form class="hero-form">
+                <input type="email" placeholder="Seu melhor email" required>
+                <button type="submit">Quero Saber Mais</button>
+            </form>
+            <p class="hero-note">Sem spam. Cancelamento fácil.</p>
+        </div>
+    </section>
+
+    <section id="benefits" class="benefits">
+        <h2>Por que escolher o barbearia-do-ze?</h2>
+        <div class="benefits-grid">
+            <div class="benefit-card">
+                <div class="benefit-icon">🚀</div>
+                <h3>Resultados Rápidos</h3>
+                <p>Implementação ágil com resultados mensuráveis em semanas, não meses.</p>
+            </div>
+            <div class="benefit-card">
+                <div class="benefit-icon">🎯</div>
+                <h3>Sob Medida</h3>
+                <p>Solução personalizada para as necessidades específicas do seu negócio.</p>
+            </div>
+            <div class="benefit-card">
+                <div class="benefit-icon">💎</div>
+                <h3>Qualidade Premium</h3>
+                <p>Padrão de qualidade internacional com suporte dedicado.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="features">
+        <h2>Tudo que você precisa em um só lugar</h2>
+        <div class="features-list">
+            <div class="feature-item">
+                <h3>✔ Interface Moderna</h3>
+                <p>Design responsivo que funciona em qualquer dispositivo.</p>
+            </div>
+            <div class="feature-item">
+                <h3>✔ Performance Otimizada</h3>
+                <p>Carregamento rápido para a melhor experiência do usuário.</p>
+            </div>
+            <div class="feature-item">
+                <h3>✔ Suporte Dedicado</h3>
+                <p>Equipe pronta para ajudar sempre que precisar.</p>
+            </div>
+            <div class="feature-item">
+                <h3>✔ Segurança Total</h3>
+                <p>Proteção de dados com as melhores práticas do mercado.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="cta" class="cta">
+        <h2>Pronto para Transformar seu Negócio?</h2>
+        <p>Entre em contato agora e descubra como podemos ajudar.</p>
+        <button class="cta-button" onclick="openContact()">Fale Conosco</button>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 barbearia-do-ze. Todos os direitos reservados.</p>
+        <p>Desenvolvido por <strong>Web Jhones</strong></p>
+    </footer>
+
+    <div id="contact-modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeContact()">&times;</span>
+            <h2>Fale Conosco</h2>
+            <form id="contact-form">
+                <input type="text" placeholder="Seu nome" required>
+                <input type="email" placeholder="Seu email" required>
+                <input type="tel" placeholder="Seu WhatsApp" required>
+                <textarea placeholder="Sua mensagem" rows="4" required></textarea>
+                <button type="submit">Enviar Mensagem</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/scripts.js"></script>
+</body>
+</html>
